@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Fire Top Up</title>
+<meta name="description" content="Free Fire diamond top up">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#070b12;color:#fff}.chrome{height:54px;background:#202124;display:flex;align-items:center;padding:0 14px;gap:12px}.dots{display:flex;gap:6px}.dots i{width:11px;height:11px;border-radius:50%;background:#777}.url{flex:1;background:#303134;border-radius:20px;padding:9px 16px;color:#aaa}.wrap{max-width:1050px;margin:auto;padding-bottom:50px}nav{padding:20px;border-bottom:1px solid #293342}.logo{font-weight:900;font-size:20px}.gold{color:#ffc400}.hero{text-align:center;padding:45px 18px 30px}.hero h1{font-size:42px;margin:12px 0}.hero p{color:#aaa}.badge{border:1px solid #ffc400;color:#ffc400;border-radius:20px;padding:7px 14px;display:inline-block}.grid{padding:0 18px;display:grid;gap:13px}.card{background:#101722;border:1px solid #303c4e;border-radius:13px;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}.diamonds{font-size:24px;font-weight:900}.price{color:#ffc400;font-weight:900;margin-top:5px}button{border:0;border-radius:8px;padding:12px 18px;background:#ffc400;color:#111;font-weight:900;cursor:pointer}.secondary{background:#3b424b;color:#fff}.out{border:1px solid #ff625b;color:#ff625b;padding:9px 12px;border-radius:8px;text-align:center;font-weight:900}.out small{display:block;color:#aaa;font-weight:normal;margin-top:3px}.owner{padding:25px 18px}.owner button{width:100%;font-size:19px;padding:17px}.owner small{display:block;font-size:12px;font-weight:normal;margin-top:5px}.features{padding:0 18px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.feature{background:#0f1620;border-radius:10px;padding:18px;text-align:center;color:#aaa}.feature b{display:block;color:#fff;margin-bottom:4px}.modal{display:none;position:fixed;inset:0;background:#000d;align-items:center;justify-content:center;padding:15px;z-index:20}.box{width:min(600px,100%);max-height:92vh;overflow:auto;background:#111a24;border:1px solid #39485c;border-radius:16px;padding:24px}.step{display:flex;justify-content:center;gap:8px;margin-bottom:18px}.step span{padding:7px 11px;border-radius:15px;background:#27303c;color:#999;font-size:12px}.step .active{background:#ffc400;color:#111}.field{width:100%;padding:13px;border-radius:8px;border:1px solid #46515e;background:#080d14;color:#fff;margin:8px 0 15px}.pay{background:#090f17;border:1px solid #2d3948;border-radius:10px;padding:16px;line-height:1.9}.status{padding:16px;border-radius:10px;text-align:center;background:#0a1119;border:1px solid #3a4655;margin:15px 0}.spinner{font-size:44px;animation:spin 1.2s linear infinite;display:inline-block}@keyframes spin{to{transform:rotate(360deg)}}.hidden{display:none!important}.green{color:#55d66b}.yellow{color:#ffc400}.red{color:#ff625b}.error{text-align:center;color:#ff625b;margin:10px 0}.order{background:#0a1119;border:1px solid #303c4e;border-radius:10px;padding:14px;margin:10px 0}@media(max-width:700px){.hero h1{font-size:34px}.features{grid-template-columns:1fr 1fr}.card{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="chrome"><div class="dots"><i></i><i></i><i></i></div><div class="url" id="browserUrl">your-topup-site.com</div></div>
+<div class="wrap">
+<nav><div class="logo">FREE <span class="gold">FIRE</span> TOP UP</div></nav>
+<section class="hero"><div class="badge">FAST • SIMPLE • SECURE</div><h1>FREE FIRE <span class="gold">TOP UP</span></h1><p>Select your diamond package to continue.</p></section>
+<div class="grid">
+<div class="card"><div><div class="diamonds">500 💎</div><div class="price">₦1,000</div></div><div class="out">OUT OF STOCK<small>Currently unavailable</small></div></div>
+<div class="card"><div><div class="diamonds">1,200 💎</div><div class="price">₦2,000</div></div><button onclick="startOrder(1200,2000)">BUY NOW</button></div>
+<div class="card"><div><div class="diamonds">2,800 💎</div><div class="price">₦4,000</div></div><button onclick="startOrder(2800,4000)">BUY NOW</button></div>
+<div class="card"><div><div class="diamonds">5,100 💎</div><div class="price">₦8,000</div></div><button onclick="startOrder(5100,8000)">BUY NOW</button></div>
+<div class="card"><div><div class="diamonds">7,000 💎</div><div class="price">₦10,000</div></div><button onclick="startOrder(7000,10000)">BUY NOW</button></div>
+</div>
+<div class="owner"><button onclick="openLogin()">🔐 OWNER LOGIN<small>Private order management</small></button></div>
+<div class="features"><div class="feature">⚡<b>Fast</b>Quick orders</div><div class="feature">🛡️<b>Secure</b>Clear payment steps</div><div class="feature">🎧<b>Support</b>Order assistance</div><div class="feature">💎<b>Simple</b>Easy top up</div></div>
+</div>
+
+<div class="modal" id="checkout"><div class="box">
+<div class="step"><span id="s1" class="active">1 Player ID</span><span id="s2">2 Payment</span><span id="s3">3 Processing</span></div>
+<section id="playerStep"><h2>Enter Player ID</h2><p style="color:#aaa">Enter the Free Fire UID that should receive the diamonds.</p><input id="uid" class="field" inputmode="numeric" placeholder="Free Fire Player ID"><button style="width:100%" onclick="toPayment()">CONTINUE TO PAYMENT</button><button class="secondary" style="width:100%;margin-top:8px" onclick="closeCheckout()">CLOSE</button></section>
+<section id="paymentStep" class="hidden"><h2>Payment & Receipt</h2><div id="selectedPackage" class="gold" style="font-weight:900;text-align:center;font-size:22px;margin-bottom:14px"></div><div class="pay"><b class="gold">OPay Payment</b><br>Account name: <b>Sunday Godswill</b><br>OPay number: <b>7073264224</b><br>Amount: <b id="amount" class="gold"></b></div><button onclick="copyOpay()" style="width:100%;margin-top:12px">📋 COPY OPay NUMBER</button><label style="display:block;margin-top:15px">Upload payment receipt</label><input id="receipt" class="field" type="file" accept="image/*,.pdf"><p style="color:#999;font-size:12px">Send the exact amount, then upload your receipt and submit.</p><button style="width:100%" onclick="submitPayment()">SUBMIT PAYMENT</button><button class="secondary" style="width:100%;margin-top:8px" onclick="backToPlayer()">BACK</button><div id="paymentError" class="error"></div></section>
+<section id="processingStep" class="hidden"><div style="text-align:center"><div class="spinner">⏳</div><h2>Processing Order</h2><p style="color:#aaa">Your payment is waiting for owner verification.</p></div><div class="status">Order reference: <b id="ref"></b><br>Player ID: <b id="showUid"></b><br>Package: <b id="showPackage"></b><br>Status: <b id="customerStatus" class="yellow">PROCESSING</b></div><p id="statusMessage" style="color:#aaa;text-align:center">Keep this page open. The status updates automatically.</p><button class="secondary" style="width:100%" onclick="closeCheckout()">CLOSE</button></section>
+</div></div>
+
+<div class="modal" id="login"><div class="box" style="max-width:400px"><h2>🔐 Owner Login</h2><p style="color:#aaa">Enter the owner password.</p><input id="password" class="field" type="password" inputmode="numeric" placeholder="Password"><button style="width:100%" onclick="loginOwner()">LOGIN</button><button class="secondary" style="width:100%;margin-top:8px" onclick="hide('login')">CLOSE</button><div id="loginError" class="error"></div></div></div>
+
+<div class="modal" id="admin"><div class="box"><h2>📋 Processing Orders</h2><p style="color:#aaa">Confirm or reject customer payment submissions.</p><div id="adminOrders"></div><button class="secondary" style="width:100%;margin-top:12px" onclick="hide('admin')">CLOSE</button></div></div>
+
+<script>
+let selected={diamonds:0,amount:0},currentRef=null,poll=null;
+function show(id){document.getElementById(id).style.display='flex'}function hide(id){document.getElementById(id).style.display='none'}
+function startOrder(d,a){selected={diamonds:d,amount:a};uid.value='';receipt.value='';paymentError.textContent='';selectedPackage.textContent=d.toLocaleString()+' 💎 — ₦'+a.toLocaleString();amount.textContent='₦'+a.toLocaleString();playerStep.classList.remove('hidden');paymentStep.classList.add('hidden');processingStep.classList.add('hidden');step(1);show('checkout')}
+function step(n){['s1','s2','s3'].forEach((x,i)=>document.getElementById(x).classList.toggle('active',i===n-1))}
+function toPayment(){if(!/^\d{5,15}$/.test(uid.value.trim()))return alert('Please enter a valid Free Fire Player ID.');playerStep.classList.add('hidden');paymentStep.classList.remove('hidden');step(2)}
+function backToPlayer(){paymentStep.classList.add('hidden');playerStep.classList.remove('hidden');step(1)}
+function copyOpay(){navigator.clipboard?navigator.clipboard.writeText('7073264224').then(()=>alert('OPay number copied.')):alert('OPay number: 7073264224')}
+async function submitPayment(){
+ paymentError.textContent='';let file=receipt.files[0];if(!file){paymentError.textContent='Please upload your payment receipt first.';return}
+ let fd=new FormData();fd.append('playerId',uid.value.trim());fd.append('diamonds',selected.diamonds);fd.append('amount',selected.amount);fd.append('receipt',file);
+ try{let r=await fetch('/api/orders',{method:'POST',body:fd});let j=await r.json();if(!r.ok)throw Error(j.error||'Submission failed');currentRef=j.reference;ref.textContent=j.reference;showUid.textContent=uid.value.trim();showPackage.textContent=selected.diamonds.toLocaleString()+' 💎';paymentStep.classList.add('hidden');processingStep.classList.remove('hidden');step(3);pollStatus()}
+ catch(e){paymentError.textContent=e.message||'Could not submit the order. Please try again.'}
+}
+function pollStatus(){clearInterval(poll);poll=setInterval(async()=>{try{let r=await fetch('/api/orders/'+encodeURIComponent(currentRef));if(!r.ok)return;let o=await r.json();if(o.status==='CONFIRMED'){customerStatus.textContent='CONFIRMED';customerStatus.className='green';statusMessage.textContent='✓ Your payment has been confirmed by the owner.';clearInterval(poll)}else if(o.status==='REJECTED'){customerStatus.textContent='REJECTED';customerStatus.className='red';statusMessage.textContent='✕ Your payment was rejected by the owner.';clearInterval(poll)}}catch(e){}},2000)}
+function closeCheckout(){clearInterval(poll);hide('checkout')}
+async function openLogin(){password.value='';loginError.textContent='';show('login');setTimeout(()=>password.focus(),50)}
+async function loginOwner(){loginError.textContent='';try{let r=await fetch('/api/admin/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:password.value})});if(!r.ok){loginError.textContent='Incorrect password.';return}hide('login');loadAdmin();show('admin')}catch(e){loginError.textContent='Unable to connect to the server.'}}
+async function loadAdmin(){let r=await fetch('/api/admin/orders');if(!r.ok){alert('Owner session expired.');return}let list=(await r.json()).filter(o=>o.status==='PROCESSING');adminOrders.innerHTML=list.length?list.map(o=>`<div class="order"><b>${o.reference}</b><br>Player ID: ${o.playerId}<br>${Number(o.diamonds).toLocaleString()} 💎 — ₦${Number(o.amount).toLocaleString()}<br>Receipt: ${o.receiptName||'Uploaded'}<div style="margin-top:12px"><button onclick="updateOrder('${o.reference}','CONFIRMED')">✓ CONFIRM</button> <button class="secondary" onclick="updateOrder('${o.reference}','REJECTED')">✕ REJECT</button></div></div>`).join(''):'<div class="status">No processing orders right now.</div>'}
+async function updateOrder(ref,status){let r=await fetch('/api/admin/orders/'+encodeURIComponent(ref),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({status})});if(r.ok)loadAdmin();else alert('Could not update order.')}
+setInterval(()=>{if(document.getElementById('admin').style.display==='flex')loadAdmin()},3000);
+</script>
+</body></html>
